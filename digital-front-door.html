@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#102d35">
   <title>Digital Front Door | Jessica DeLozier</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=consistency-20261024">
+  <link rel="stylesheet" href="styles.css?v=portfolio-proof">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -23,7 +23,11 @@
   <p><a class="button primary" href="digital-front-door-summary.pdf">View one-page case study (PDF) <span aria-hidden="true">↗</span></a></p>
   <section class="project" aria-labelledby="dfd-example">
     <h2 id="dfd-example">Worked example: “Is my prescription ready?”</h2>
-    <p>The FastAPI prototype classifies the question as a refill-status request and returns a mock pickup-readiness response. The proposed production connector would retrieve that status from Retail Rx. The design calls for routing sensitive or complex requests to a person.</p>
+    <ol class="request-flow" aria-label="Proposed refill-status workflow">
+      <li><strong>Classify the request</strong><span>FastAPI identifies the question as a refill-status inquiry.</span></li>
+      <li><strong>Retrieve the status</strong><span>The prototype uses mock pickup data. The proposed connector would query Retail Rx.</span></li>
+      <li><strong>Respond or escalate</strong><span>Explain pickup readiness or route sensitive and complex requests to a person.</span></li>
+    </ol>
   </section>
   <section class="project" aria-labelledby="dfd-design">
     <h2 id="dfd-design">Design and evaluation</h2>
